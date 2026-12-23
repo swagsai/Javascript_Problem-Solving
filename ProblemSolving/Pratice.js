@@ -104,16 +104,16 @@
 //       }
 //     }
 // }
-//     let arr = [2, 5, 2, 8, 5, 2, 9, 8];  
+    let arr = [2, 5, 2, 8, 5, 2, 9, 8];  
 
-//    let duplicateArr = []
+   let duplicateArr = []
 
-//  arr.forEach((value)=>{
-//  if(!duplicateArr.includes(value)){
-//     duplicateArr.push(value)
-//   }
-//  })
-// console.log(duplicateArr);
+ arr.forEach((value)=>{
+ if(!duplicateArr.includes(value)){
+    duplicateArr.push(value)
+  }
+ })
+console.log(duplicateArr);
 
 // for( ; num>0;num=Math.floor(num/10)){
 //      let digit  = num%10
@@ -187,14 +187,95 @@
 
 // Expected output: [10, 20, 30, 40, 50]
 
-let str = "javascript";
+// let str = "javascript";
 
-let reverse = "";
+// let reverse = "";
 
-for(let i=str.length-1;i>=0;i--){
-    reverse = reverse+str[i]
-}
-console.log(reverse);
+// for(let i=str.length-1;i>=0;i--){
+//     reverse = reverse+str[i]
+// }
+// console.log(reverse);
+
+// let str = "JavaScript Developer";
+// let counts = {a:0,e:0,i:0,o:0,u:0}
+
+// let lowerString = str.toLowerCase();
+
+// for(let value of lowerString){
+//     if(value in counts){
+//         counts[value]++
+//     }
+// }
+// console.log(counts);
+
+// let arr = [10, 45, 23, 89, 12, 67];
+
+// let smallest = arr[0];
+
+// for(let i=0;i<arr.length;i++){
+//   if(arr[i]< smallest){
+//     smallest = arr[i]
+//   }
+// }
+// console.log(smallest);
+
+// let str = "I am learning JavaScript programming";
+
+// let currentWord = "";
+// let longestWord = "";
+
+// for (let i = 0; i < str.length; i++) {
+
+//     if (str[i] !== " ") {
+//         currentWord += str[i];
+//     } else {
+
+//         if (currentWord.length > longestWord.length) {
+//             longestWord = currentWord;
+//         }
+
+//         currentWord = "";
+//     }
+// }
+
+// // Check the last word
+// if (currentWord.length > longestWord.length) {
+//   console.log(currentWord.length,"currentWord.length");
+//   console.log(longestWord.length,"longestWord.length");
+  
+  
+//     longestWord = currentWord;
+// }
+
+// console.log(longestWord);
+
+// let arr = [10, 20, 10, 30, 20, 10, 40];
+// let maxCount = 0;
+// let maxFrequent = 0;
+
+// for(let i=0;i<arr.length;i++){
+//    let count = 0
+//     for(let j=0;j<arr.length;j++){
+//         if(arr[i]===arr[j]){
+//             count++
+//         }
+//     }
+//     if(count>maxCount){
+//         maxCount = count
+//         maxFrequent = arr[i]
+//     }
+// }
+// console.log(maxFrequent);
+
+
+
+
+
+
+
+
+
+
 
 
 
